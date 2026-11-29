@@ -22,3 +22,12 @@ def ReadTxt():
             continue
         break
     return file.read()
+
+def WriteTxt(contenu):
+    """
+    Permet d'écrire un string dans un fichier txt
+    """
+    file = open("txt/result.txt", "w", encoding="utf-8" )
+    file.write(contenu)
+
+WriteTxt("Essai")
