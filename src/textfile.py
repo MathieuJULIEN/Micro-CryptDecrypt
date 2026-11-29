@@ -29,5 +29,3 @@ def WriteTxt(contenu):
     """
     file = open("txt/result.txt", "w", encoding="utf-8" )
     file.write(contenu)
-
-WriteTxt("Essai")
