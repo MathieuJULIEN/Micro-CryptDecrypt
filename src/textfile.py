@@ -1,5 +1,7 @@
 import time
 import src.clear as clear
+from src.startprogram import ConfirmExit
+import error
 
 def ReadTxt():
     """
@@ -18,7 +20,25 @@ def ReadTxt():
         except FileNotFoundError:
             clear.ClearCmd()
             print("\nNom de Fichier Non valide, veuillez vérifier votre saisi\n")
-            time.sleep(2)
+            while True:
+                print("\n 1 - Re-saisir \n 0 - Quitter\n")
+                ChoixOption=input("Option choisi : ")
+                print("\n")
+                if ChoixOption == "1" :
+                    clear.ClearCmd()
+                    break
+                elif ChoixOption == "0":
+                    clear.ClearCmd()
+                    if ConfirmExit() == True:
+                        break
+                    else :
+                        clear.ClearCmd()
+                        continue
+                else :
+                    print(error.err_choix_menu())
+                    time.sleep(3)
+                    clear.ClearCmd()
+                    continue
             continue
         break
     return file.read()
