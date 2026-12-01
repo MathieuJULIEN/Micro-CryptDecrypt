@@ -1,7 +1,7 @@
 import time
 import src.clear as clear
-from src.startprogram import ConfirmExit
-import error
+from src import error
+import sys
 
 def ReadTxt():
     """
@@ -29,11 +29,7 @@ def ReadTxt():
                     break
                 elif ChoixOption == "0":
                     clear.ClearCmd()
-                    if ConfirmExit() == True:
-                        break
-                    else :
-                        clear.ClearCmd()
-                        continue
+                    sys.exit()
                 else :
                     print(error.err_choix_menu())
                     time.sleep(3)
