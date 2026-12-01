@@ -44,5 +44,6 @@ def Decrypteur():
                     texteuncrypt+=messagecrypte[y]
     if partxt == True :
         WriteTxt(texteuncrypt)
+        return "Regarder dans l'emplacement du fichier de l'application. Normalement result.txt devrait s'y trouver."
     else :
         return "\n"+texteuncrypt

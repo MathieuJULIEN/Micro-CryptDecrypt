@@ -12,7 +12,7 @@ def ReadTxt():
             veriftxt+=namefile[len(namefile)-4:]
         if veriftxt!=".txt":
             namefile+=".txt"
-        runfile = "txt/"+namefile
+        runfile = namefile
         try:
             file = open(runfile,"r",encoding="utf-8")
         except FileNotFoundError:
@@ -27,5 +27,5 @@ def WriteTxt(contenu):
     """
     Permet d'écrire un string dans un fichier txt
     """
-    file = open("txt/result.txt", "w", encoding="utf-8" )
+    file = open("result.txt", "w", encoding="utf-8" )
     file.write(contenu)

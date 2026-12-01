@@ -61,5 +61,6 @@ def Encrypteur():
     VerEncrypt=texteswap
     if partxt == True :
         WriteTxt(VerEncrypt)
+        return "\nRegarder dans l'emplacement du fichier de l'application. Normalement result.txt devrait s'y trouver."
     else :
         return "\n"+VerEncrypt
