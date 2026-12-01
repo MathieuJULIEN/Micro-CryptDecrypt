@@ -8,6 +8,8 @@
 
 * 🔒 **Chiffrement de texte :** Saisissez votre phrase et obtenez en une version crypté unique grâce a la clé de cryptage.
 * 🔓 **Déchiffrement rapide :** Obtenez le message original en insérant le message crypté.
+* 📄 **Import depuis un fichier `.txt` :** Chargez directement un message depuis n'importe quel fichier texte placé à côté du logiciel.
+* 💾 **Export dans `Result.txt` :** Sauvegardez automatiquement le résultat chiffré ou déchiffré dans un fichier `Result.txt`.
 
 ---
 
@@ -20,6 +22,17 @@ Aucune installation de Python n'est requise pour utiliser le logiciel sur Window
 3. Double-cliquez sur le fichier pour lancer le programme.
 
 > **⚠️ Note concernant Windows SmartScreen :** Comme le logiciel n'a pas la signature numérique par un certificat payant, Windows peut afficher un écran bleu *"Windows a protégé votre ordinateur"*. Cliquez simplement sur **Informations complémentaires** et **Exécuter quand même**.
+
+---
+
+## 📄 Utilisation avec des fichiers `.txt`
+
+Pour chiffrer ou déchiffrer un fichier texte directement :
+
+1. Placez votre fichier `.txt` dans le **même dossier** que `Micro-CryptDecrypt.exe` (ou `main.py` si vous lancez le code source). Un fichier `example.txt` est disponible dans le dépôt pour tester.
+2. Lancez le programme et choisissez l'option de lecture depuis un fichier.
+3. Saisissez le **nom de votre fichier** (ex. `example.txt`) lorsque le logiciel vous le demande.
+4. Récupérez le résultat généré automatiquement dans le fichier **`Result.txt`** créé dans ce même dossier.
 
 ---
 
