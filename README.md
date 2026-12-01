@@ -6,7 +6,7 @@
 
 ## ✨ Fonctionnalités
 
-* 🔒 **Chiffrement de texte :** Saisissez votre phrase et obtenez en une version crypté accompagné de sa clé de cryptage.
+* 🔒 **Chiffrement de texte :** Saisissez votre phrase et obtenez en une version crypté unique grâce a la clé de cryptage.
 * 🔓 **Déchiffrement rapide :** Obtenez le message original en insérant le message crypté.
 
 ---
@@ -15,7 +15,7 @@
 
 Aucune installation de Python n'est requise pour utiliser le logiciel sur Windows.
 
-1. Rendez-vous dans l'onglet **[Releases](https://github.com)** sur la droite de cette page.
+1. Rendez-vous dans l'onglet **[Releases](https://github.com/MathieuJULIEN/Micro-CryptDecrypt/releases)** sur la droite de cette page.
 2. Téléchargez le fichier `Micro-CryptDecrypt.exe` de la dernière version disponible.
 3. Double-cliquez sur le fichier pour lancer le programme.
 
@@ -44,8 +44,8 @@ Si vous souhaitez exécuter le code Python directement ou explorer les fichiers 
 * [x] Création de l'exécutable Windows (`.exe`) avec icône personnalisée (`Micro-CryptDecrypt.ico`) **(v1.0)**.
 * [x] Vérification d'une potentielle mise à jour pour l'exécutable **(v1.1)**.
 * [ ] Lecture d'un message depuis un fichier `.txt` **(v2.0)**.
-* [ ] Envoie du résultat chiffré ou déchiffré dans un fichier `Result.txt` **(v2.0)**.
-* [ ] Création d'une Interface graphique pour ne plus exécuter dans le terminal. **(V2.1)**
+* [ ] Envoi du résultat chiffré ou déchiffré dans un fichier `Result.txt` **(v2.0)**.
+* [ ] Création d'une Interface graphique pour ne plus exécuter dans le terminal. **(v2.1)**
 * [ ] Version web accessible directement sur téléphone. **(v2.1)**
 
 ---

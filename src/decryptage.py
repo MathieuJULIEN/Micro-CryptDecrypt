@@ -1,7 +1,27 @@
 from src import error
+from src import clear
+from src.textfile import *
+import time
 
 def Decrypteur():
-    messagecrypte=input("Saisir votre message Crypté : ")
+    while True :
+        print("\n\nSouhaitez vous crypter un message que vous saisissez ou un fichier texte ?\n\n 1 - Saisir un message \n 2 - utiliser un .txt")
+        saisi=input("\nOption sélectionné : ")
+        if saisi == "1" :
+            partxt = False
+            clear.ClearCmd()
+            messagecrypte = str(input("Saisir votre message Crypté : "))
+            break
+        elif saisi == "2" :
+            partxt = True
+            clear.ClearCmd()
+            messagecrypte = ReadTxt()
+            break
+        else :
+            print(error.err_choix_menu())
+            time.sleep(3)
+            clear.ClearCmd()
+            continue
     if len(messagecrypte)<7:
         return error.err_message_trop_court()
     sommepourcle=0
@@ -22,4 +42,7 @@ def Decrypteur():
             else:
                 if z==95:
                     texteuncrypt+=messagecrypte[y]
-    return "\n"+texteuncrypt
+    if partxt == True :
+        WriteTxt(texteuncrypt)
+    else :
+        return "\n"+texteuncrypt

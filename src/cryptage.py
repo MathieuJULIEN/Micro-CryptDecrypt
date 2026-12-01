@@ -1,5 +1,10 @@
 from random import *
 
+import time
+import src.clear as clear
+import src.error as error
+from src.textfile import *
+
 def clecryptage():
     """
     Cette fonction s'occupe de créer une clé de cryptage,
@@ -26,7 +31,24 @@ def Encrypteur():
     caractere="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ ,;/!%éàèêîôöïë()[]=+-@&1234567890*$_<>|~'.?"
     caractereswap="Hride4xSB UyVg._IöTZbvp@Fé5D78nP~,=jJ6RNo!lè'm[K?tX+O*$|qGWaêzQMôEYsîL-ï%/<ë;3C2(9wA>1)]&àcukh0f"
     caractereswapcle=caractereswap[cleint:] + caractereswap[:cleint]
-    texte = str(input("Saisir votre texte : "))
+    while True :
+        print("\n\nSouhaitez vous crypter un message que vous saisissez ou un fichier texte ?\n\n 1 - Saisir un message \n 2 - utiliser un .txt")
+        saisi=input("\nOption sélectionné : ")
+        if saisi == "1" :
+            partxt = False
+            clear.ClearCmd()
+            texte = str(input("Saisir votre texte : "))
+            break
+        elif saisi == "2" :
+            partxt = True
+            clear.ClearCmd()
+            texte = ReadTxt()
+            break
+        else :
+            print(error.err_choix_menu())
+            time.sleep(3)
+            clear.ClearCmd()
+            continue
     for i in range(len(texte)):
         for y in range(96):
             if texte[i]==caractere[y]:
@@ -37,4 +59,7 @@ def Encrypteur():
                     texteswap+=texte[i]
     
     VerEncrypt=texteswap
-    return "\n"+VerEncrypt
+    if partxt == True :
+        WriteTxt(VerEncrypt)
+    else :
+        return "\n"+VerEncrypt
