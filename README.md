@@ -43,8 +43,8 @@ Si vous souhaitez exécuter le code Python directement ou explorer les fichiers 
 
 * [x] Création de l'exécutable Windows (`.exe`) avec icône personnalisée (`Micro-CryptDecrypt.ico`) **(v1.0)**.
 * [x] Vérification d'une potentielle mise à jour pour l'exécutable **(v1.1)**.
-* [ ] Lecture d'un message depuis un fichier `.txt` **(v2.0)**.
-* [ ] Envoi du résultat chiffré ou déchiffré dans un fichier `Result.txt` **(v2.0)**.
+* [x] Lecture d'un message depuis un fichier `.txt` **(v2.0)**.
+* [x] Envoi du résultat chiffré ou déchiffré dans un fichier `Result.txt` **(v2.0)**.
 * [ ] Création d'une Interface graphique pour ne plus exécuter dans le terminal. **(v2.1)**
 * [ ] Version web accessible directement sur téléphone. **(v2.1)**
 
